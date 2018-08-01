@@ -2,10 +2,15 @@
 
 版本：v1.4.0
 安装包快照：
+
 （大陆）http://39.107.52.143/asch-linux-1.4.0-mainnet-14.04.tar.gz
+
 （香港）http://47.75.26.122/asch-linux-1.4.0-mainnet-14.04.tar.gz
+
 数据库快照：
+
 （大陆）http://39.107.52.143/blockchain-mainnet-snapshot.tar.gz
+
 （香港）http://47.75.26.122/blockchain-mainnet-snapshot.tar.gz
 
 
