@@ -36,5 +36,6 @@ Database snapshot：
 
 - cd asch directory，pull the latest master code：`git pull`
 - checkout to 1.4.0 tag： `git checkout v1.4.0`
+- npm install
 - Rebuild：`./aschd rebuild`， choose the right option based on your server location
 - Start the node：`NET_VERSION=mainnet node app.js --daemon`
