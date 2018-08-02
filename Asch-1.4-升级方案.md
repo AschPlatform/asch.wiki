@@ -36,6 +36,7 @@
 - 进去 asch 目录，拉取最新master 分支代码：`git pull`
 - 切换到 1.4.0 tag： `git checkout v1.4.0`
 - npm install
+- 新建目录(mkdir) 'public/dist', 'chains', 'tmp', 'logs', 'bin', 'data'
 - 重建：`./aschd rebuild`， 根据自己服务器的位置选择合适的节点
 - 启动：`NET_VERSION=mainnet node app.js --daemon`
 
