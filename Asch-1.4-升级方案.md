@@ -17,7 +17,7 @@
 ### 老版本节点升级方案
 
 - 进入到 asch 安装目录，停止节点: `./aschd stop`
-- 下载 aschd： `wget http://39.107.52.143/aschd`
+- 下载 aschd： `rm -f aschd && wget http://39.107.52.143/aschd`
 - 授权：`chmod a+x aschd`
 - 升级：`./aschd upgrade`
 - 重建：`./aschd rebuild`， 根据自己服务器的位置选择合适的节点
