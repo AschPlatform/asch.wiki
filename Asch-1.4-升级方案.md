@@ -28,7 +28,7 @@
 ### 新节点安装
 
 - 下载安装包：根据服务器的位置选择安装包下载链接
-- 解压安装包：`tar zvxf asch-linux-1.4.1-mainnet-14.04.tar.gz`
+- 解压安装包：`tar zvxf asch-linux-1.4.1-mainnet.tar.gz`
 - 进入 asch 目录：`cd asch-linux-1.4.1-mainnet`
 - 重建：`./aschd rebuild`， 根据自己服务器的位置选择合适的节点
 - 启动：`./aschd start`，此时应该升级完毕，可以正常启动了
