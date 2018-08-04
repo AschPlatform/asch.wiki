@@ -1,11 +1,11 @@
 ### Basic information
 
-Version：v1.4.0
+Version：v1.4.1
 Installation package snapshot：
 
-（Mainland China）http://39.107.52.143/asch-linux-1.4.0-mainnet-14.04.tar.gz
+（Mainland China）http://39.107.52.143/asch-linux-1.4.1-mainnet.tar.gz
 
-（Hong Kong）http://47.75.26.122/asch-linux-1.4.0-mainnet-14.04.tar.gz
+（Hong Kong）http://47.75.26.122/asch-linux-1.4.1-mainnet.tar.gz
 
 Database snapshot：
 
@@ -26,8 +26,8 @@ Database snapshot：
 ### New installation
 
 - Download the installation package based on you server location
-- `tar zvxf asch-linux-1.4.0-mainnet-14.04.tar.gz`
-- `cd asch-linux-1.4.0-mainnet`
+- `tar zvxf asch-linux-1.4.1-mainnet.tar.gz`
+- `cd asch-linux-1.4.1-mainnet`
 - Rebuild：`./aschd rebuild`， choose the right option based on your server location
 - Start the node：`./aschd start`
 
@@ -35,7 +35,7 @@ Database snapshot：
 ### Install from source code
 
 - cd asch directory，pull the latest master code：`git pull`
-- checkout to 1.4.0 tag： `git checkout v1.4.0`
+- checkout to 1.4.1 tag： `git checkout v1.4.1`
 - npm install
 - Rebuild：`./aschd rebuild`， choose the right option based on your server location
 - Start the node：`NET_VERSION=mainnet node app.js --daemon`
