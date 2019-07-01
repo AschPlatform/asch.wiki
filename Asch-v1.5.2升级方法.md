@@ -19,6 +19,7 @@
 
 ### 源码安装升级
 
+- 请先确认node的版本为10.13以上，推荐使用v10.15.x
 - 进入 asch 目录，拉取最新代码：`git pull`
 - 切换到 1.5.2 tag： `git checkout v1.5.2`
 - npm install
